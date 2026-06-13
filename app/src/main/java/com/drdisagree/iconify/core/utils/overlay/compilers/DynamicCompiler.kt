@@ -11,6 +11,7 @@ import com.drdisagree.iconify.core.utils.overlay.resource.ResourceManager
 import com.drdisagree.iconify.core.utils.overlay.resource.ResourceType
 import com.drdisagree.iconify.data.common.Const.FRAMEWORK_PACKAGE
 import com.drdisagree.iconify.data.common.Const.LAUNCHER3_PACKAGE
+import com.drdisagree.iconify.data.common.Const.LAWNCHAIR_PACKAGE
 import com.drdisagree.iconify.data.common.Const.PIXEL_LAUNCHER_PACKAGE
 import com.drdisagree.iconify.data.common.Const.SETTINGS_PACKAGE
 import com.drdisagree.iconify.data.common.Const.SYSTEMUI_PACKAGE
@@ -57,6 +58,7 @@ object DynamicCompiler {
                         SYSTEMUI_PACKAGE,
                         PIXEL_LAUNCHER_PACKAGE,
                         LAUNCHER3_PACKAGE,
+                        LAWNCHAIR_PACKAGE,
                         SETTINGS_PACKAGE
                     )
                 }
@@ -292,6 +294,7 @@ object DynamicCompiler {
             PIXEL_LAUNCHER_PACKAGE -> "Dynamic3"
             LAUNCHER3_PACKAGE -> "Dynamic4"
             SETTINGS_PACKAGE -> "Dynamic5"
+            LAWNCHAIR_PACKAGE -> "Dynamic6"
             else -> throw Exception("Unknown package: $packageName")
         }
     }

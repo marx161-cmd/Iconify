@@ -10,6 +10,7 @@ import com.drdisagree.iconify.core.preferences.PreferenceScreen
 import com.drdisagree.iconify.core.preferences.preferenceScreen
 import com.drdisagree.iconify.core.preferences.stringRes
 import com.drdisagree.iconify.core.ui.components.others.PreviewComposable
+import com.drdisagree.iconify.data.common.Preferences.PIXELXPERT_COMPATIBILITY_MODE
 import com.drdisagree.iconify.data.keys.XposedKey
 import com.drdisagree.iconify.features.common.viewmodels.SystemActionViewModel
 import kotlin.math.roundToInt
@@ -20,6 +21,7 @@ val qsMarginsPreferences = preferenceScreen {
             key = XposedKey.CUSTOM_QS_MARGINS,
             isMasterSwitch = true,
             title = stringRes(R.string.custom_qs_margin_title),
+            isVisible = { !it.getBoolean(PIXELXPERT_COMPATIBILITY_MODE) }
         )
     }
 
@@ -30,7 +32,8 @@ val qsMarginsPreferences = preferenceScreen {
             min = 0f,
             max = 300f,
             valueLabel = { "${it.roundToInt()}dp" },
-            isEnabled = { it.getBoolean(XposedKey.CUSTOM_QS_MARGINS) }
+            isEnabled = { it.getBoolean(XposedKey.CUSTOM_QS_MARGINS) },
+            isVisible = { !it.getBoolean(PIXELXPERT_COMPATIBILITY_MODE) }
         )
 
         slider(
@@ -39,7 +42,8 @@ val qsMarginsPreferences = preferenceScreen {
             min = 0f,
             max = 300f,
             valueLabel = { "${it.roundToInt()}dp" },
-            isEnabled = { it.getBoolean(XposedKey.CUSTOM_QS_MARGINS) }
+            isEnabled = { it.getBoolean(XposedKey.CUSTOM_QS_MARGINS) },
+            isVisible = { !it.getBoolean(PIXELXPERT_COMPATIBILITY_MODE) }
         )
     }
 
@@ -50,7 +54,8 @@ val qsMarginsPreferences = preferenceScreen {
             min = 0f,
             max = 300f,
             valueLabel = { "${it.roundToInt()}dp" },
-            isEnabled = { it.getBoolean(XposedKey.CUSTOM_QS_MARGINS) }
+            isEnabled = { it.getBoolean(XposedKey.CUSTOM_QS_MARGINS) },
+            isVisible = { !it.getBoolean(PIXELXPERT_COMPATIBILITY_MODE) }
         )
 
         slider(
@@ -59,7 +64,8 @@ val qsMarginsPreferences = preferenceScreen {
             min = 0f,
             max = 300f,
             valueLabel = { "${it.roundToInt()}dp" },
-            isEnabled = { it.getBoolean(XposedKey.CUSTOM_QS_MARGINS) }
+            isEnabled = { it.getBoolean(XposedKey.CUSTOM_QS_MARGINS) },
+            isVisible = { !it.getBoolean(PIXELXPERT_COMPATIBILITY_MODE) }
         )
     }
 
@@ -67,6 +73,7 @@ val qsMarginsPreferences = preferenceScreen {
         info(
             key = "qs_margins_info",
             text = stringRes(R.string.qs_panel_top_margin_info),
+            isVisible = { !it.getBoolean(PIXELXPERT_COMPATIBILITY_MODE) },
         )
     }
 }

@@ -23,7 +23,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.drdisagree.iconify"
+        applicationId = "com.drdisagree.iconify.foss"
         minSdk = 36
         targetSdk = 36
         versionCode = 26
@@ -70,7 +70,7 @@ android {
             isMinifyEnabled = true
             isShrinkResources = true
             signingConfig = releaseSigning
-            resValue("string", "derived_app_name", "Iconify")
+            resValue("string", "derived_app_name", "Iconify (FOSS)")
             proguardFiles(
                 getDefaultProguardFile("proguard-android-optimize.txt"),
                 "proguard-rules.pro", "proguard-release.pro"

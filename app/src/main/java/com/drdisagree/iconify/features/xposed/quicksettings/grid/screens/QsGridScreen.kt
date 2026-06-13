@@ -10,6 +10,7 @@ import com.drdisagree.iconify.core.preferences.PreferenceScreen
 import com.drdisagree.iconify.core.preferences.preferenceScreen
 import com.drdisagree.iconify.core.preferences.stringRes
 import com.drdisagree.iconify.core.ui.components.others.PreviewComposable
+import com.drdisagree.iconify.data.common.Preferences.PIXELXPERT_COMPATIBILITY_MODE
 import com.drdisagree.iconify.data.keys.XposedKey
 import com.drdisagree.iconify.features.common.viewmodels.SystemActionViewModel
 import kotlin.math.roundToInt
@@ -20,6 +21,7 @@ val qsGridPreferences = preferenceScreen {
             key = XposedKey.CUSTOM_QS_GRID,
             isMasterSwitch = true,
             title = stringRes(R.string.activity_title_qs_row_column),
+            isVisible = { !it.getBoolean(PIXELXPERT_COMPATIBILITY_MODE) }
         )
     }
 
@@ -32,6 +34,7 @@ val qsGridPreferences = preferenceScreen {
             steps = 2,
             valueLabel = { "${it.roundToInt()}" },
             isEnabled = { it.getBoolean(XposedKey.CUSTOM_QS_GRID) },
+            isVisible = { !it.getBoolean(PIXELXPERT_COMPATIBILITY_MODE) },
         )
 
         slider(
@@ -41,7 +44,8 @@ val qsGridPreferences = preferenceScreen {
             max = 8f,
             steps = 6,
             valueLabel = { "${it.roundToInt()}" },
-            isEnabled = { it.getBoolean(XposedKey.CUSTOM_QS_GRID) }
+            isEnabled = { it.getBoolean(XposedKey.CUSTOM_QS_GRID) },
+            isVisible = { !it.getBoolean(PIXELXPERT_COMPATIBILITY_MODE) }
         )
 
         slider(
@@ -52,6 +56,7 @@ val qsGridPreferences = preferenceScreen {
             steps = 5,
             valueLabel = { "${it.roundToInt()}" },
             isEnabled = { it.getBoolean(XposedKey.CUSTOM_QS_GRID) },
+            isVisible = { !it.getBoolean(PIXELXPERT_COMPATIBILITY_MODE) },
         )
     }
 
@@ -64,6 +69,7 @@ val qsGridPreferences = preferenceScreen {
             steps = 2,
             valueLabel = { "${it.roundToInt()}" },
             isEnabled = { it.getBoolean(XposedKey.CUSTOM_QS_GRID) },
+            isVisible = { !it.getBoolean(PIXELXPERT_COMPATIBILITY_MODE) },
         )
 
         slider(
@@ -73,7 +79,8 @@ val qsGridPreferences = preferenceScreen {
             max = 8f,
             steps = 6,
             valueLabel = { "${it.roundToInt()}" },
-            isEnabled = { it.getBoolean(XposedKey.CUSTOM_QS_GRID) }
+            isEnabled = { it.getBoolean(XposedKey.CUSTOM_QS_GRID) },
+            isVisible = { !it.getBoolean(PIXELXPERT_COMPATIBILITY_MODE) }
         )
 
         slider(
@@ -84,6 +91,7 @@ val qsGridPreferences = preferenceScreen {
             steps = 7,
             valueLabel = { "${it.roundToInt()}" },
             isEnabled = { it.getBoolean(XposedKey.CUSTOM_QS_GRID) },
+            isVisible = { !it.getBoolean(PIXELXPERT_COMPATIBILITY_MODE) },
         )
     }
 
@@ -91,6 +99,7 @@ val qsGridPreferences = preferenceScreen {
         info(
             key = "qs_grid_info",
             text = stringRes(R.string.qs_grid_footer_info),
+            isVisible = { !it.getBoolean(PIXELXPERT_COMPATIBILITY_MODE) },
         )
     }
 }

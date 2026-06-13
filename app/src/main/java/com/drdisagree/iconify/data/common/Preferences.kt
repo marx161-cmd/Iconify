@@ -4,6 +4,7 @@ object Preferences {
 
     // Xposed mods
     const val XPOSED_HOOK_CHECK = "xposedHookCheck"
+    const val PIXELXPERT_COMPATIBILITY_MODE = "pixelxpert_compatibility_mode"
 
     // Xposed view tags
     const val ICONIFY_HEADER_CLOCK_TAG = "iconify_header_clock"

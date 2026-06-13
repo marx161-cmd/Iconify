@@ -14,6 +14,7 @@ import com.drdisagree.iconify.core.preferences.iconRes
 import com.drdisagree.iconify.core.preferences.preferenceScreen
 import com.drdisagree.iconify.core.preferences.stringRes
 import com.drdisagree.iconify.core.ui.components.others.PreviewComposable
+import com.drdisagree.iconify.data.common.Preferences.PIXELXPERT_COMPATIBILITY_MODE
 import com.drdisagree.iconify.data.keys.XposedKey
 import com.drdisagree.iconify.features.common.viewmodels.SystemActionViewModel
 import kotlin.math.roundToInt
@@ -50,6 +51,7 @@ val xposedStatusbarPreferences = preferenceScreen {
             title = stringRes(R.string.sb_clock_position_title),
             entries = arrayRes(R.array.status_bar_clock_position_entries),
             entryValues = arrayRes(R.array.status_bar_clock_position_values),
+            isVisible = { !it.getBoolean(PIXELXPERT_COMPATIBILITY_MODE) }
         )
 
         switch(
@@ -62,6 +64,7 @@ val xposedStatusbarPreferences = preferenceScreen {
             key = XposedKey.STATUSBAR_CLOCK_TEXT_SIZE_SWITCH,
             title = stringRes(R.string.sb_clock_size_switch_title),
             summary = { stringRes(R.string.sb_clock_size_switch_desc) },
+            isVisible = { !it.getBoolean(PIXELXPERT_COMPATIBILITY_MODE) }
         )
 
         slider(
@@ -71,7 +74,10 @@ val xposedStatusbarPreferences = preferenceScreen {
             max = 24f,
             steps = 13,
             valueLabel = { "${it.roundToInt()}px" },
-            isVisible = { pref -> pref.getBoolean(XposedKey.STATUSBAR_CLOCK_TEXT_SIZE_SWITCH) }
+            isVisible = { pref ->
+                !pref.getBoolean(PIXELXPERT_COMPATIBILITY_MODE) &&
+                        pref.getBoolean(XposedKey.STATUSBAR_CLOCK_TEXT_SIZE_SWITCH)
+            }
         )
     }
 

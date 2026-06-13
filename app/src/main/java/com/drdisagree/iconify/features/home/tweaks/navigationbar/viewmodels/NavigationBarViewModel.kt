@@ -9,6 +9,7 @@ import com.drdisagree.iconify.core.utils.overlay.resource.ResourceEntry
 import com.drdisagree.iconify.core.utils.overlay.resource.ResourceManager
 import com.drdisagree.iconify.data.common.Const.FRAMEWORK_PACKAGE
 import com.drdisagree.iconify.data.common.Const.LAUNCHER3_PACKAGE
+import com.drdisagree.iconify.data.common.Const.LAWNCHAIR_PACKAGE
 import com.drdisagree.iconify.data.common.Const.PIXEL_LAUNCHER_PACKAGE
 import com.drdisagree.iconify.data.common.Const.SYSTEMUI_PACKAGE
 import com.drdisagree.iconify.data.events.ToastUiEvent
@@ -139,6 +140,12 @@ class NavigationBarViewModel @Inject constructor(
             "dimen",
             "taskbar_stashed_handle_height",
             "0dp"
+        ),
+        ResourceEntry(
+            LAWNCHAIR_PACKAGE,
+            "dimen",
+            "taskbar_stashed_handle_height",
+            "0dp"
         )
     )
 
@@ -226,6 +233,12 @@ class NavigationBarViewModel @Inject constructor(
         ),
         ResourceEntry(
             LAUNCHER3_PACKAGE,
+            "dimen",
+            "taskbar_stashed_handle_height",
+            "0dp"
+        ),
+        ResourceEntry(
+            LAWNCHAIR_PACKAGE,
             "dimen",
             "taskbar_stashed_handle_height",
             "0dp"
@@ -330,7 +343,19 @@ class NavigationBarViewModel @Inject constructor(
             "0.2dp"
         ),
         ResourceEntry(
+            LAWNCHAIR_PACKAGE,
+            "dimen",
+            "transient_taskbar_stashed_height",
+            "0.2dp"
+        ),
+        ResourceEntry(
             LAUNCHER3_PACKAGE,
+            "dimen",
+            "taskbar_from_nav_threshold",
+            "10dp"
+        ),
+        ResourceEntry(
+            LAWNCHAIR_PACKAGE,
             "dimen",
             "taskbar_from_nav_threshold",
             "10dp"
@@ -342,7 +367,19 @@ class NavigationBarViewModel @Inject constructor(
             "0.2dp"
         ),
         ResourceEntry(
+            LAWNCHAIR_PACKAGE,
+            "dimen",
+            "taskbar_stashed_size",
+            "0.2dp"
+        ),
+        ResourceEntry(
             LAUNCHER3_PACKAGE,
+            "dimen",
+            "taskbar_suw_insets",
+            "0.1dp"
+        ),
+        ResourceEntry(
+            LAWNCHAIR_PACKAGE,
             "dimen",
             "taskbar_suw_insets",
             "0.1dp"
@@ -366,7 +403,19 @@ class NavigationBarViewModel @Inject constructor(
             "0dp"
         ),
         ResourceEntry(
+            LAWNCHAIR_PACKAGE,
+            "dimen",
+            "taskbar_nav_buttons_size",
+            "0dp"
+        ),
+        ResourceEntry(
             LAUNCHER3_PACKAGE,
+            "dimen",
+            "taskbar_stashed_handle_height",
+            "0dp"
+        ),
+        ResourceEntry(
+            LAWNCHAIR_PACKAGE,
             "dimen",
             "taskbar_stashed_handle_height",
             "0dp"
@@ -402,13 +451,31 @@ class NavigationBarViewModel @Inject constructor(
             pillWidth.toString() + "dp"
         ),
         ResourceEntry(
+            LAWNCHAIR_PACKAGE,
+            "dimen",
+            "taskbar_stashed_handle_width",
+            pillWidth.toString() + "dp"
+        ),
+        ResourceEntry(
             LAUNCHER3_PACKAGE,
             "dimen",
             "taskbar_stashed_small_screen",
             pillWidth.toString() + "dp"
         ),
         ResourceEntry(
+            LAWNCHAIR_PACKAGE,
+            "dimen",
+            "taskbar_stashed_small_screen",
+            pillWidth.toString() + "dp"
+        ),
+        ResourceEntry(
             LAUNCHER3_PACKAGE,
+            "dimen",
+            "taskbar_stashed_handle_height",
+            pillThickness.toString() + "dp"
+        ),
+        ResourceEntry(
+            LAWNCHAIR_PACKAGE,
             "dimen",
             "taskbar_stashed_handle_height",
             pillThickness.toString() + "dp"

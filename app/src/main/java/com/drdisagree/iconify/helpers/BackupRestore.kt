@@ -13,7 +13,7 @@ object BackupRestore {
 
     private val ICONIFY_COMPONENTS = listOf(
         "CR1", "CR2", // Corner radius
-        "Dynamic1", "Dynamic2", "Dynamic3", "Dynamic4", "Dynamic5", // Dynamically generated
+        "Dynamic1", "Dynamic2", "Dynamic3", "Dynamic4", "Dynamic5", "Dynamic6", // Dynamically generated
         "NFN", // Notification
         "SGIC", // Signal icon
         "SIP1", "SIP2", "SIP3", // Settings icon pack

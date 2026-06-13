@@ -12,6 +12,7 @@ import com.drdisagree.iconify.core.preferences.iconRes
 import com.drdisagree.iconify.core.preferences.preferenceScreen
 import com.drdisagree.iconify.core.preferences.stringRes
 import com.drdisagree.iconify.core.ui.components.others.PreviewComposable
+import com.drdisagree.iconify.data.common.Preferences.PIXELXPERT_COMPATIBILITY_MODE
 import com.drdisagree.iconify.data.keys.XposedKey
 import com.drdisagree.iconify.features.common.viewmodels.SystemActionViewModel
 import kotlin.math.roundToInt
@@ -59,6 +60,7 @@ val quickSettingsPreferences = preferenceScreen {
             icon = iconRes(R.drawable.ic_qs_row_column),
             title = stringRes(R.string.activity_title_qs_row_column),
             summary = { stringRes(R.string.activity_desc_qs_row_column) },
+            isVisible = { !it.getBoolean(PIXELXPERT_COMPATIBILITY_MODE) },
             onClick = {
                 it.navController.navigate(NavRoutes.MainGraph.Xposed.QuickSettings.Grid) {
                     launchSingleTop = true
@@ -84,6 +86,7 @@ val quickSettingsPreferences = preferenceScreen {
             key = XposedKey.CUSTOM_QS_MARGINS,
             title = stringRes(R.string.custom_qs_margin_title),
             summary = { stringRes(R.string.custom_qs_margin_desc) },
+            isVisible = { !it.getBoolean(PIXELXPERT_COMPATIBILITY_MODE) },
             onClick = {
                 it.navController.navigate(NavRoutes.MainGraph.Xposed.QuickSettings.Margins) {
                     launchSingleTop = true

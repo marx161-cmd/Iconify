@@ -43,6 +43,7 @@ import com.drdisagree.iconify.core.utils.weather.WeatherConfig
 import com.drdisagree.iconify.data.common.Const.GITHUB_REPO
 import com.drdisagree.iconify.data.common.Const.ICONIFY_CROWDIN
 import com.drdisagree.iconify.data.common.Const.TELEGRAM_GROUP
+import com.drdisagree.iconify.data.common.Preferences.PIXELXPERT_COMPATIBILITY_MODE
 import com.drdisagree.iconify.data.common.Resources.MODULE_DIR
 import com.drdisagree.iconify.data.keys.SettingsKey
 import com.drdisagree.iconify.features.common.viewmodels.DynamicResourceViewModel
@@ -92,6 +93,13 @@ fun settingsPreferences(
     }
 
     category(title = stringRes(R.string.settings_section_title_miscellaneous)) {
+        switch(
+            key = PIXELXPERT_COMPATIBILITY_MODE,
+            icon = iconRes(R.drawable.ic_info_duotone),
+            title = stringRes(R.string.settings_pixelxpert_compatibility_mode_title),
+            summary = { stringRes(R.string.settings_pixelxpert_compatibility_mode_desc) },
+        )
+
         switch(
             key = SettingsKey.RESTART_SYSTEMUI_AFTER_BOOT,
             icon = iconRes(R.drawable.ic_restart_systemui_after_boot),

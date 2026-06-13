@@ -149,6 +149,8 @@
     <string name="settings_manual_restart_systemui">Notify for manual SystemUI restart</string>
     <string name="settings_systemui_restart_required">SystemUI restart required</string>
     <string name="settings_section_title_miscellaneous">Miscellaneous</string>
+    <string name="settings_pixelxpert_compatibility_mode_title">PixelXpert Compatibility Mode</string>
+    <string name="settings_pixelxpert_compatibility_mode_desc">Hide Iconify clock and QS layout controls that overlap with PixelXpert.</string>
     <string name="settings_restart_systemui_after_boot_title">Restart SystemUI After Boot</string>
     <string name="settings_restart_systemui_after_boot_desc">Some options like blur intensity doesn\'t take effect until systemui is restarted</string>
     <string name="settings_show_home_page_card_title">Show Home Page Card</string>
